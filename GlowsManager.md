@@ -15,7 +15,7 @@ Remove observer from all glow objects:
 GlowsManager.getInstance().removeViewer(Player viewer);
 ```
 
-And also clear and get the entire list of generated glow objects:
+And also clear and get the entire list of created glow objects:
 ```java
 GlowsManager.getInstance().clear();
 GlowsManager.getInstance().getGlows();
