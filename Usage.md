@@ -1,14 +1,8 @@
 First you need to create a glow object:
 (You can use a builder for this)
 ```java
-/*
- * If you specify several colors,
- * you will also need to pass the main plugin class to the builder,
- * the animation refresh time in ticks, and,
- * optionally, whether the animation should be performed asynchronously
- */
 Glow glow = Glow.builder()
-                .animatedColor(ChatColor.GREEN)
+                .color(ChatColor.GREEN)
                 .name("test")
                 .build();
 ```
