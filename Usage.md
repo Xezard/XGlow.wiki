@@ -8,7 +8,7 @@ Glow glow = Glow.builder()
 ```
 
 You can add entity to glow object holders,
-to make this entity glow with glow object colors.
+to make this entity glow with glow object color.
 The glow of the entity will be seen by all viewers
 which the glow object contains:
 ```java
