@@ -20,7 +20,7 @@ And then add XGlow to the dependency:
 - Maven:
   ```
   <dependency>
-      <groupId>com.github.Xezard</groupId>
+      <groupId>com.github.Xezard.XGlow</groupId>
       <artifactId>XGlow</artifactId>
       <version>{latest_version}</version>
   </dependency>
