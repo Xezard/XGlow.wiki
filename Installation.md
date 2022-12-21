@@ -15,7 +15,7 @@ And then add XGlow to the dependency:
 - Gradle: 
   ```
   dependencies {
-      implementation 'com.github.Xezard:XGlow:{latest_version}'
+      implementation 'com.github.Xezard.XGlow:XGlow:{latest_version}'
   }
 - Maven:
   ```
