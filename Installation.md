@@ -15,12 +15,12 @@ And then add XGlow to the dependency:
 - Gradle: 
   ```
   dependencies {
-      implementation 'ru.xezard:XGlowAPI:{latest_version}'
+      implementation 'com.github.Xezard.XGlow:XGlowAPI:{latest_version}'
   }
 - Maven:
   ```
   <dependency>
-      <groupId>ru.xezard</groupId>
+      <groupId>com.github.Xezard.XGlow</groupId>
       <artifactId>XGlowAPI</artifactId>
       <version>{latest_version}</version>
   </dependency>
